@@ -75,6 +75,8 @@ No GitHub sign-in needed. Both files sit in the PEEL3 repository, alongside PEEL
 
 ## Part 2 · Phase 1 — Text in, vocabulary out
 
+**More guidance about Voyant see here:** [[text](https://beta.voyant-tools.org/docs/tutorial-start.html)](https://beta.voyant-tools.org/docs/tutorial-start.html)
+
 ### 2.1 Upload your cleaned text
 
 **1.** Go to https://voyant.inf.puc-rio.br.
