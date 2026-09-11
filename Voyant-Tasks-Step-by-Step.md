@@ -115,6 +115,8 @@ _**More guidance about Voyant see here:**_ [https://beta.voyant-tools.org/docs/t
 
 *The live Data Collection Notebook — same content either way you opened it.*
 
+_**More guidance about Spyral see here:**_ [https://beta.voyant-tools.org/docs/tutorial-notebook.html](https://beta.voyant-tools.org/docs/tutorial-notebook.html)
+
 ### 2.4 Paste your corpus ID into the first cell
 
 **1.** Find the cell under the heading **Your Text Panel**.
