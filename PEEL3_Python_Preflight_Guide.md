@@ -40,6 +40,32 @@ Also a one-time, persistent install. Paste this as your first message:
 
 > Check whether Python 3 is available in this session by running `python3 --version`. If it's missing, install it with `brew install python3`. If that fails because Homebrew itself isn't installed, tell me — Homebrew needs its own one-time setup from brew.sh before it can install anything — rather than trying to work around it another way. Once the install finishes, re-run `python3 --version` in this same session and only tell me it's ready once you see a real version string.
 
+## Installing Python manually, without Claude
+
+If you'd rather just get Python installed once, up front, before ever starting a PEEL3 session — or Claude's own install attempt got stuck — here's the by-hand version for a native Windows or Mac machine. (There's no "manual" version for Case 1's disposable cloud container — you don't have a desktop or file browser on that machine to install anything from, which is exactly why that case uses the per-session prompt instead.)
+
+### Windows, by hand
+
+1. Go to [python.org/downloads](https://www.python.org/downloads/) in your browser and click the yellow "Download Python 3.x.x" button (it auto-detects Windows).
+2. Run the downloaded installer.
+3. **Important:** on the very first screen, tick the checkbox at the bottom, **"Add python.exe to PATH,"** before clicking anything else. This is the step people miss, and skipping it is what causes the "not found" problem in the first place.
+4. Click **Install Now**. If offered, "Disable path length limit" at the end is safe to accept.
+5. Click **Close** when it finishes.
+6. Open a **new** Command Prompt or PowerShell window — not one that was already open, since it won't see the updated PATH.
+7. Type `python --version` and press Enter. You should see something like `Python 3.12.7`.
+8. If it doesn't work — especially if it silently opens the Microsoft Store instead of printing a version — Windows' built-in alias stub is shadowing the real install. Go to **Settings → Apps → Advanced app settings → App execution aliases**, and turn **off** the toggles for `python.exe` and `python3.exe`. Open another new terminal and try step 7 again.
+
+**Alternative (also manual, just faster if you're comfortable with a terminal):** open PowerShell and run `winget install -e --id Python.Python.3.12`, then open a new terminal and verify with step 7 above.
+
+### Mac, by hand
+
+1. Open **Terminal** (Spotlight → type "Terminal") and check first whether you already have it: `python3 --version`. If that prints a version, you're done.
+2. If not, the simplest path is Homebrew. Check if you have it with `brew --version`. If that fails, install Homebrew itself first by pasting the command from [brew.sh](https://brew.sh) into Terminal and following its on-screen prompts — it will ask for your Mac login password, and at the end it prints one or two lines you need to copy and run to finish adding Homebrew to your PATH. Do that before continuing.
+3. Once `brew --version` works, run `brew install python3`.
+4. Verify with `python3 --version` in the same Terminal window.
+
+**Alternative:** download the macOS installer (a `.pkg` file) from [python.org/downloads](https://www.python.org/downloads/), run it, and click through the installer wizard, then verify with `python3 --version` in a new Terminal window.
+
 ## If you maintain the PEEL3 skill/prompt itself
 
 The most durable fix is to put an environment check inside the skill's own opening steps, so it runs automatically every time Phase 1 starts instead of depending on the researcher recognizing which case they're in and pasting the right prompt. That preflight should: detect whether it's in a disposable Linux container vs. a native Windows/Mac session, and branch to the right fix above — including checking *both* `python` and `python3`, since a native Windows install often only registers the former, and watching for the Windows alias-stub symptom specifically rather than treating it as a plain "not installed" case.
