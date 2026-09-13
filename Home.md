@@ -20,7 +20,7 @@ The complete Researcher Guides live as hosted Spyral notebook pages, not in this
 
 - [Why PEEL is built this way (Core Concepts)](https://voyant.inf.puc-rio.br/spyral/pbai-serg@gh/PEEL3-Documentation-Concepts/)
 - [How to run Phase 1](https://voyant.inf.puc-rio.br/spyral/pbai-serg@gh/PEEL3-Documentation-Phase1/)
-- [How to run Phase 2](https://voyant.inf.puc-rio.br/spyral/pbai-serg@gh/PEEL3-Documentation-Phase2/) *(the online copy hasn't caught up to v2.0 yet — until it does, treat it as describing the prior pipeline; the Researcher Guides zip in the package already reflects v2.0)*
+- [How to run Phase 2](https://voyant.inf.puc-rio.br/spyral/pbai-serg@gh/PEEL3-Documentation-Phase2/) 
 - [How to run Phase 3](https://voyant.inf.puc-rio.br/spyral/pbai-serg@gh/PEEL3-Documentation-Phase3/)
 - [Example / worked notebook](https://voyant.inf.puc-rio.br/spyral/pbai-serg@gh/PEEL3-NotebookDemo/)
 - [Tips and known issues](https://voyant.inf.puc-rio.br/spyral/pbai-serg@gh/PEEL3-Documentation-Tips/)
