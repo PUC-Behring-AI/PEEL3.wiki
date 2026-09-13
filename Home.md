@@ -8,6 +8,7 @@ Current skill versions: **phase1 v1.31 · phase2 v2.0 · phase3 v2.57**. If you 
 
 | Page | What it covers |
 |---|---|
+| [PEEL3 Quick Start Guide](PEEL3_Quick_Start_Guide) | The whole workflow on one page — what you do by hand, what you hand to Claude in each phase, and what each phase gives back. Start here if you just want the checklist. |
 | [Voyant Tasks, Step by Step](Voyant-Tasks-Step-by-Step) | The hands-on Voyant work in Phase 1 and Phase 3, with screenshots — uploading your text, exporting Terms/Phrases, registering categories, uploading the stopword list and comparison corpus, and keeping your own copy of the two live Spyral notebooks. |
 | [PEEL3 Python Preflight Guide](PEEL3_Python_Preflight_Guide) | How to avoid the "no working Python 3" interruption when starting Phase 1 in a new Claude Code / Cowork session — a quick preflight check to run before invoking the skill, plus one-time install steps if you're running PEEL3 outside a Claude session. |
 
